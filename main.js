@@ -1,4 +1,4 @@
-//* Exercise 1 - Create a Simple Object - Book *//
+//* Exercise 1 - Create a Simple Object *//
 const book = {
     title: "Diary of a Wimpy Kid",
     author: "Jeff Kinney",
@@ -12,7 +12,7 @@ const book = {
     }           
 };
 
-//* Exercise 2 - Building a Constructor Function - Animal *//
+//* Exercise 2 - Building a Constructor Function *//
 function Animal(name, species, sound) {
     this.species = cat;
     this.name = Menew; 
@@ -22,7 +22,7 @@ function Animal(name, species, sound) {
     };
 }
 
-//* Exercise 3 - Expand the Blueprint - Student *//
+//* Exercise 3 - Expand the Blueprint *//
 function Student(name, age, grade) {
     this.name = name;
     this.grade = grade;
